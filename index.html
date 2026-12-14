@@ -121,6 +121,13 @@
   .skills td:first-child { font: 500 .9rem var(--mono); white-space: nowrap; }
   .skills td:last-child { color: var(--ink-soft); }
 
+  ol.plain { margin: 0; padding-left: 1.4em; max-width: 38em; }
+  ol.plain li { margin: 6px 0; padding-left: 4px; }
+  ul.zips { list-style: none; margin: 20px 0 0; padding: 16px 18px; border: 1.5px solid var(--ink);
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px 24px; }
+  .zips a { font: 500 .92rem var(--mono); }
+  .size { color: var(--ink-soft); font-size: .85rem; }
+  .note { color: var(--ink-soft); font-size: .93rem; margin: 12px 0 0; max-width: 40em; }
   dl.faq { margin: 8px 0 0; }
   .faq dt { font-weight: 600; margin-top: 20px; }
   .faq dd { margin: 4px 0 0; max-width: 38em; }
@@ -160,7 +167,7 @@
   </div>
 
   <h2>설치 순서</h2>
-  <p class="intro">위에서부터 하나씩 따라 하고, 끝난 단계는 체크해 주세요. 체크한 내용은 이 브라우저에 저장됩니다.</p>
+  <p class="intro">이 방법은 지금 쓰는 컴퓨터에만 설치합니다. 여러 컴퓨터에서 쓰시려면 아래 <a href="#account">계정에 올려서 모든 컴퓨터에서 쓰기</a>가 편합니다. 위에서부터 하나씩 따라 하고, 끝난 단계는 체크해 주세요. 체크한 내용은 이 브라우저에 저장됩니다.</p>
   <p class="progress" aria-live="polite"><strong id="count">0</strong> / 5 단계 완료</p>
 
   <ol class="steps">
@@ -240,6 +247,29 @@
     </tbody>
   </table>
 
+  <h2 id="account">계정에 올려서 모든 컴퓨터에서 쓰기</h2>
+  <p class="intro">claude.ai 계정에 스킬을 한 번 올려 두면, 그 계정으로 로그인한 모든 Windows 컴퓨터의 Claude Code에 스킬이 자동으로 내려옵니다. 위의 설치 순서는 하지 않아도 됩니다.</p>
+  <ol class="plain">
+    <li>claude.ai의 <b>설정 → 기능</b>에서 <b>코드 실행 및 파일 만들기</b>를 켭니다. 회사 계정이면 관리자가 스킬 기능을 허용해 둬야 합니다.</li>
+    <li>아래에서 업로드용 ZIP 파일 10개를 내려받습니다. 압축은 풀지 않습니다.</li>
+    <li>claude.ai 왼쪽 메뉴의 <b>Customize → Skills</b>에서 <b>+</b>, <b>Create skill</b>, <b>Upload a skill</b>을 차례로 누르고 ZIP 파일 하나를 고릅니다. 10개 모두 한 번씩 올립니다.</li>
+    <li>Windows의 Claude Code를 최신 버전으로 업데이트하고, <kbd>/login</kbd>으로 같은 claude.ai 계정에 로그인합니다.</li>
+    <li>Claude Code를 다시 열고 <span class="mark">사용할 수 있는 스킬 목록 보여줘</span>라고 물어 10개가 나오는지 확인합니다.</li>
+  </ol>
+  <ul class="zips">
+      <li><a href="https://github.com/gywn000929-bot/claude-skills/raw/main/upload/agent-browser.zip" download>agent-browser.zip</a> <span class="size">2KB</span></li>
+      <li><a href="https://github.com/gywn000929-bot/claude-skills/raw/main/upload/find-skills.zip" download>find-skills.zip</a> <span class="size">3KB</span></li>
+      <li><a href="https://github.com/gywn000929-bot/claude-skills/raw/main/upload/design-taste-frontend.zip" download>design-taste-frontend.zip</a> <span class="size">30MB</span></li>
+      <li><a href="https://github.com/gywn000929-bot/claude-skills/raw/main/upload/mcp-builder.zip" download>mcp-builder.zip</a> <span class="size">56KB</span></li>
+      <li><a href="https://github.com/gywn000929-bot/claude-skills/raw/main/upload/vercel-react-best-practices.zip" download>vercel-react-best-practices.zip</a> <span class="size">100KB</span></li>
+      <li><a href="https://github.com/gywn000929-bot/claude-skills/raw/main/upload/web-design-guidelines.zip" download>web-design-guidelines.zip</a> <span class="size">6KB</span></li>
+      <li><a href="https://github.com/gywn000929-bot/claude-skills/raw/main/upload/diagnosing-bugs.zip" download>diagnosing-bugs.zip</a> <span class="size">6KB</span></li>
+      <li><a href="https://github.com/gywn000929-bot/claude-skills/raw/main/upload/grill-me.zip" download>grill-me.zip</a> <span class="size">1KB</span></li>
+      <li><a href="https://github.com/gywn000929-bot/claude-skills/raw/main/upload/grilling.zip" download>grilling.zip</a> <span class="size">2KB</span></li>
+      <li><a href="https://github.com/gywn000929-bot/claude-skills/raw/main/upload/git-guardrails-claude-code.zip" download>git-guardrails-claude-code.zip</a> <span class="size">3KB</span></li>
+  </ul>
+  <p class="note">업로드용 ZIP은 claude.ai가 받지 않는 설정 세 가지를 뺀 버전입니다. 그래서 design-taste-frontend는 작업 끝 자동 품질 검사가 빠지고, grill-me는 부탁하지 않아도 Claude가 쓸 수 있으며, agent-browser는 스킬 목록에 보입니다. design-taste-frontend는 30MB라 크기 제한으로 올라가지 않으면 위의 설치 순서로 이 컴퓨터에만 설치하세요.</p>
+
   <h2>문제가 생기면</h2>
   <dl class="faq">
     <dt>"git은 인식되지 않습니다"라고 나와요.</dt>
@@ -248,6 +278,8 @@
     <dd>Node.js가 없습니다. 4단계는 선택이라 건너뛰어도 나머지 9종은 정상으로 동작합니다.</dd>
     <dt>Claude Code에 스킬이 안 보여요.</dt>
     <dd>Claude Code를 완전히 닫고 다시 여세요. 그래도 안 보이면 파일 탐색기 주소창에 <span class="mark">%USERPROFILE%\.claude\skills</span>를 입력해 폴더 10개가 있는지 확인하세요.</dd>
+    <dt>계정에 올린 스킬이 Claude Code에 안 보여요.</dt>
+    <dd>Claude Code가 API 키가 아니라 claude.ai 계정으로 로그인되어 있는지 <kbd>/login</kbd>으로 확인하세요. 계정에서 바꾼 내용은 약 10분 안에 반영됩니다.</dd>
     <dt>나중에 스킬을 지우고 싶어요.</dt>
     <dd>위 폴더에서 지우고 싶은 스킬 폴더를 삭제하면 됩니다.</dd>
   </dl>
