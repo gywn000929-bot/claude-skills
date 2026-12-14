@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code 스킬 모음</title>
+<meta name="description" content="이 저장소의 .claude/skills에 설치된 Claude Code 스킬 10개">
+<style>
+  :root {
+    --bg: #fafaf9; --fg: #1c1917; --muted: #57534e; --line: #e7e5e4;
+    --card: #ffffff; --accent: #c2410c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1c1917; --fg: #f5f5f4; --muted: #a8a29e; --line: #292524; --card: #232120; --accent: #fb923c; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.6 system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  }
+  main { max-width: 880px; margin: 0 auto; padding: 64px 24px 80px; }
+  h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 12px; letter-spacing: -0.01em; }
+  .lead { color: var(--muted); margin: 0 0 8px; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin: 0 0 40px; }
+  code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  li {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 18px 20px;
+  }
+  h2 { font-size: 1.05rem; margin: 0 0 4px; }
+  h2 code { font-size: 1rem; }
+  li p { margin: 0 0 10px; }
+  .links { font-size: 0.875rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; }
+  section { margin-top: 48px; }
+  h3 { font-size: 1.1rem; margin: 0 0 8px; }
+  pre {
+    background: var(--card); border: 1px solid var(--line); border-radius: 8px;
+    padding: 14px 16px; overflow-x: auto; margin: 0;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Claude Code 스킬 모음</h1>
+  <p class="lead">이 저장소의 <code>.claude/skills/</code>에 설치된 스킬 10개입니다. 이 저장소에서 Claude Code를 열면 자동으로 불러옵니다.</p>
+  <p class="meta">저장소: <a href="https://github.com/gywn000929-bot/claude-skills">gywn000929-bot/claude-skills</a> · 각 스킬의 출처와 커밋은 <a href="https://github.com/gywn000929-bot/claude-skills/blob/main/skills-lock.json"><code>skills-lock.json</code></a>에 있습니다.</p>
+
+  <ol>
+    <li>
+      <h2><code>agent-browser</code></h2>
+      <p>AI 에이전트용 브라우저 자동화 CLI. 웹사이트 열기, 폼 입력, 클릭, 스크린샷, 데이터 추출, 웹앱 테스트에 씁니다.</p>
+      <p class="links"><a href="https://github.com/gywn000929-bot/claude-skills/tree/main/.claude/skills/agent-browser">스킬 파일</a><a href="https://github.com/vercel-labs/agent-browser">출처: vercel-labs/agent-browser</a></p>
+    </li>
+    <li>
+      <h2><code>find-skills</code></h2>
+      <p>"X를 하는 스킬이 있나?" 같은 질문에 맞는 에이전트 스킬을 찾아 설치하도록 돕습니다.</p>
+      <p class="links"><a href="https://github.com/gywn000929-bot/claude-skills/tree/main/.claude/skills/find-skills">스킬 파일</a><a href="https://github.com/vercel-labs/skills">출처: vercel-labs/skills</a></p>
+    </li>
+    <li>
+      <h2><code>design-taste-frontend</code></h2>
+      <p>뻔한 템플릿 느낌을 피하는 프론트엔드 디자인 스킬. 랜딩 페이지, 회사·제품 사이트를 만들거나 다듬고 검토할 때 씁니다.</p>
+      <p class="links"><a href="https://github.com/gywn000929-bot/claude-skills/tree/main/.claude/skills/design-taste-frontend">스킬 파일</a><a href="https://github.com/Leonxlnx/taste-skill">출처: Leonxlnx/taste-skill</a></p>
+    </li>
+    <li>
+      <h2><code>mcp-builder</code></h2>
+      <p>외부 API·서비스를 LLM 도구로 연결하는 MCP 서버를 Python(FastMCP)이나 TypeScript로 만드는 가이드.</p>
+      <p class="links"><a href="https://github.com/gywn000929-bot/claude-skills/tree/main/.claude/skills/mcp-builder">스킬 파일</a><a href="https://github.com/anthropics/skills">출처: anthropics/skills</a></p>
+    </li>
+    <li>
+      <h2><code>vercel-react-best-practices</code></h2>
+      <p>Vercel 엔지니어링의 React·Next.js 성능 최적화 가이드. 컴포넌트, 데이터 패칭, 번들 최적화 작업에 씁니다.</p>
+      <p class="links"><a href="https://github.com/gywn000929-bot/claude-skills/tree/main/.claude/skills/vercel-react-best-practices">스킬 파일</a><a href="https://github.com/vercel-labs/agent-skills">출처: vercel-labs/agent-skills</a></p>
+    </li>
+    <li>
+      <h2><code>web-design-guidelines</code></h2>
+      <p>UI 코드가 Web Interface Guidelines를 지키는지 검토합니다. UI·접근성·UX 점검에 씁니다.</p>
+      <p class="links"><a href="https://github.com/gywn000929-bot/claude-skills/tree/main/.claude/skills/web-design-guidelines">스킬 파일</a><a href="https://github.com/vercel-labs/agent-skills">출처: vercel-labs/agent-skills</a></p>
+    </li>
+    <li>
+      <h2><code>diagnosing-bugs</code></h2>
+      <p>어려운 버그와 성능 저하를 진단하는 절차. 무언가 깨지거나, 에러가 나거나, 느릴 때 씁니다.</p>
+      <p class="links"><a href="https://github.com/gywn000929-bot/claude-skills/tree/main/.claude/skills/diagnosing-bugs">스킬 파일</a><a href="https://github.com/mattpocock/skills">출처: mattpocock/skills</a></p>
+    </li>
+    <li>
+      <h2><code>grill-me</code></h2>
+      <p>계획이나 설계를 날카롭게 다듬기 위한 집요한 인터뷰.</p>
+      <p class="links"><a href="https://github.com/gywn000929-bot/claude-skills/tree/main/.claude/skills/grill-me">스킬 파일</a><a href="https://github.com/mattpocock/skills">출처: mattpocock/skills</a></p>
+    </li>
+    <li>
+      <h2><code>grilling</code></h2>
+      <p>계획·결정·아이디어에 대해 끈질기게 질문해서 생각의 허점을 찾아냅니다.</p>
+      <p class="links"><a href="https://github.com/gywn000929-bot/claude-skills/tree/main/.claude/skills/grilling">스킬 파일</a><a href="https://github.com/mattpocock/skills">출처: mattpocock/skills</a></p>
+    </li>
+    <li>
+      <h2><code>git-guardrails-claude-code</code></h2>
+      <p>push, reset --hard, clean, branch -D 같은 위험한 git 명령을 실행 전에 막는 Claude Code 훅을 설정합니다.</p>
+      <p class="links"><a href="https://github.com/gywn000929-bot/claude-skills/tree/main/.claude/skills/git-guardrails-claude-code">스킬 파일</a><a href="https://github.com/mattpocock/skills">출처: mattpocock/skills</a></p>
+    </li>
+  </ol>
+
+  <section>
+    <h3>다른 프로젝트에 설치하기</h3>
+    <p>각 스킬은 아래 형식의 명령으로 설치했습니다.</p>
+    <pre><code>npx --yes skills@latest add &lt;저장소&gt; --skill &lt;이름&gt; --agent claude-code --yes --copy</code></pre>
+  </section>
+</main>
+</body>
+</html>
